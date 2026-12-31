@@ -1,0 +1,8 @@
+# CODEOWNERS — owners for pipeline files.
+# Pipeline changes (.basecamp.yml, Makefile, bootstrap.sh, ci/) require review.
+# Team handle: @soccentric-vela/platform  (adjust if the org uses a different team).
+*                @soccentric-vela/platform
+/.basecamp.yml   @soccentric-vela/platform
+/Makefile        @soccentric-vela/platform
+/bootstrap.sh    @soccentric-vela/platform
+/ci/             @soccentric-vela/platform
